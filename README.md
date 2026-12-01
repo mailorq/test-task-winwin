@@ -2,10 +2,10 @@
 
 Python 3.11+, no dependencies
 
-- `prompts.py`: system prompt, answer schema, filters
-- `model.py`: call to the model (OpenAI Responses API)
-- `api.py`: backend, `POST /search`
-- `test_api.py`: tests
+- `prototype/prompts.py`: system prompt, answer schema, filters
+- `prototype/model.py`: call to the model (OpenAI Responses API)
+- `prototype/api.py`: backend, `POST /search`
+- `prototype/test_api.py`: tests
 
 ```
 python api.py # JSON for the three sample messages
@@ -14,7 +14,7 @@ python -m unittest
 ```
 
 Without `--live` the model answers are fixed templates for the three sample messages, so no key
-is needed. For a real call put `LLM_API_KEY` into `.env` next to `model.py` (`LLM_BASE_URL` and
+is needed. For a real call put `LLM_API_KEY` into `.env` next to `prototype/model.py` (`LLM_BASE_URL` and
 `LLM_MODEL` are optional) and add `--live`. Variables set in the shell take priority. `.env` is
 ignored by git, keep it out of archives too. The live call is untested
 
